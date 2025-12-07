@@ -1,0 +1,5 @@
+langchain-community
+langchain-mcp-adapters
+psycopg[binary]
+faiss-cpu
+fastmcp

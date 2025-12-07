@@ -1,0 +1,8 @@
+settings.py
+
+# Ignore all files in the venv directory
+venv/*
+
+# ignore compiled Python files
+*.pyc
+__pycache__/

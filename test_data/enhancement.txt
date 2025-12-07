@@ -1,0 +1,1 @@
+what is an enhancement?:can either be a task or a code that adds logics to a system. for smurps, the framework is frappe.
